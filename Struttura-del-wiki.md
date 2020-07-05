@@ -1,6 +1,4 @@
-# OpenMed
-
-La documentazione di progetto è logicamente suddivisa nelle seguenti macroaree:
+La documentazione di progetto contenuta in questo wiki è logicamente suddivisa nelle seguenti macroaree:
 
 * Introduzione
 * Analisi testuale
