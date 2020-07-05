@@ -1,5 +1,3 @@
-# Introduzione
-
 Questo progetto nasce da una idea di Nicola Caione.
 
 La FAIS (Federazione Associazione Incontinenti Stomizzati, Onlus con circa 80000 associati) intende realizzare un progetto open source per una applicazione di telemedicina.
