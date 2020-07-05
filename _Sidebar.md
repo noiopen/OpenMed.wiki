@@ -1,5 +1,4 @@
-* [Documentazione di progetto](https://github.com/noiopen/OpenMed/wiki/OpenMed---documentazione-di-progetto)
-* [Introduzione](https://github.com/noiopen/OpenMed/wiki/Introduzione)
+* [Introduzione](https://github.com/noiopen/OpenMed/wiki/001 Introduzione)
 * [Analisi Testuale]()
-* [Use Cases]()
+* [Casi d'uso]()
 * [Diagrammi di classe]()
