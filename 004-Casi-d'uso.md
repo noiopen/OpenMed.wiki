@@ -1,1 +1,1 @@
-questa sezione conterrà l'analisi dei casi d'uso, ogni caso d'uso avrà la struttura definita in questo template:
+questa sezione conterrà l'analisi dei casi d'uso, ogni caso d'uso avrà la struttura definita in [questo template](https://github.com/noiopen/OpenMed/wiki/800-use-case-template)
