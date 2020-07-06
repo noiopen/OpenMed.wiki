@@ -12,7 +12,7 @@ La app consentirà all'assistito di:
 * richiedere aiuto ad un volontario
 * seguire la cura, inserendo informazioni rilevanti  ai fini della cura e del monitoraggio dell’utilizzo dei presidi medici e di eventuali problematiche occorse nella gestione della patologia/condizione
 * gestire appuntamenti con le strutture sanitarie
-* gestire i ticket e i pagamenti relativi alla prestazione sanitaria esportata
+* gestire i ticket e i pagamenti relativi alla prestazione sanitaria prenotata
 
 ## gestione backoffice
 
