@@ -19,3 +19,6 @@ La app consentirà all'assistito di:
 * gestione turni
 * gestione utenti
 
+# Accessibilità
+
+Il progetto verrà sviluppato nel rispetto della direttiva [WGCA 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
