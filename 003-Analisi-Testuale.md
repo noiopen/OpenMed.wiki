@@ -13,7 +13,7 @@ i **terapeuti** sono i soggetti che possono erogare **trattamenti sanitari** agl
 
 ## Volontari
 
-i **volontari ** sono i soggetti che mettono a disposizione il proprio tempo per aiutare gli **utenti stomizzati**
+i **volontari** sono i soggetti che mettono a disposizione il proprio tempo per aiutare gli **utenti stomizzati**
 
 ## Ambulatori
 
@@ -21,4 +21,4 @@ gli ambulatori sono le istituzioni presso le quali gli **utenti stomizzati** pos
 
 ## Appuntamenti
 
-gli appuntamenti sono una relazione tra gli **utenti stomizzati** e i **terapeuti**, oppure tra gli **utenti stomizzati** e i** volontari**
+gli appuntamenti sono una relazione tra gli **utenti stomizzati** e i **terapeuti**, oppure tra gli **utenti stomizzati** e i **volontari**
