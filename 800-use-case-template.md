@@ -27,10 +27,19 @@ Descrizione del risultato che l’attore primario si attende da questa particola
 Elenco dei requisiti aggiuntivi, significativi per questo caso d’uso, che dovranno essere considerati nelle attività di progettazione, implementazione e test. Ad esempio, requisiti non funzionali, regole di business, specifica di algoritmi.
 ## Sistema di riferimento o Subject
 _A subject is a classifier (including subsystem, component, or even class) representing a business, software system, physical system or device under analysis, design, or consideration, having some behavior, and to which a set of use cases applies._
-Indicazione del sistema a cui si riferisce il caso d’uso, nel caso di questo progetto i Subject potrebbero essere:
+
+Indicazione del sistema a cui si riferisce il caso d’uso, nel caso di questo progetto i primi Subject potrebbero essere:
  
 *  `<<software system>> App`
 *  `<<software system>> Backoffice`
+
+ma successivamente ci troveremo a definire anche
+
+*  `<<subsystem>> App Frontend`
+*  `<<subsystem>> Backoffice Frontend`
+*  `<<subsystem>> Backend`
+
+ecc
 
 ## Pre-Condizioni
 Ciò che deve essere vero prima che inizi il caso d’uso
@@ -43,6 +52,7 @@ L'attore o attori dai quali il caso d'uso prende l'avvio
 ## Attori Secondari
 Gli altri attori eventualmente coinvolti nel caso d'uso
 ## Trigger
+una ulteriore specifica delle Pre Condizioni
 ## Scenario Base o Main Flow
 una lista di coppie <passo> <descrizione>
 ## Estende il caso d'uso
