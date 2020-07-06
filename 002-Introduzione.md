@@ -21,4 +21,8 @@ La app consentirà all'assistito di:
 
 # Accessibilità
 
-Il progetto verrà sviluppato nel rispetto della direttiva [WGCA 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/glance/)
+Il progetto verrà sviluppato nel rispetto della direttiva [WCAG 2.1](https://www.w3.org/WAI/standards-guidelines/wcag/glance/) definita dal W3C nell'ambito dell'iniziativa WAI (Web Accessibility Initiative)
+
+_WCAG 2.0 is approved as an ISO standard: ISO/IEC 40500:2012_ questo standard è liberamente accessibile [dal sito W3C](https://www.w3.org/TR/WCAG20/)
+
+
