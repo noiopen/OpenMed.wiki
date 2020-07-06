@@ -1,0 +1,1 @@
+questa sezione conterrà i diagrammi di classe relativi alle entità definite nella analisi testuale
