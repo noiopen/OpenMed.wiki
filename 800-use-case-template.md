@@ -1,18 +1,19 @@
 si consiglia di adottare per ogni use case la seguente struttura, ispirata dagli appunti di Adriano Comai.
 
-# ID
-# Obiettivo
-# Requisiti associati
-# Sistema di riferimento
-# Pre-Condizioni
-# Post-Condizioni per Successo:
-# Post-Condizioni per Fallimento:
-# Primary Actors
-# Secondary Actors
-# Trigger
-# Main Flow
-# Estende il caso d'uso:
-# Specializza il caso d'uso:
+ ID|.
+ -|-
+ Obiettivo|.
+ Requisiti associati|.
+ Sistema di riferimento|.
+ Pre-Condizioni|.
+ Post-Condizioni per Successo|.
+ Post-Condizioni per Fallimento|.
+ Primary Actors|.
+ Secondary Actors|.
+ Trigger|.
+ Main Flow|.
+ Estende il caso d'uso|.
+ Specializza il caso d'uso|.
 
 # Legenda
 
