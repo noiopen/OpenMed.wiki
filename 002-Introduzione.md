@@ -3,7 +3,7 @@ Un gruppo di associazioni operanti nel terzo settore intende realizzare in OpenS
 Il progetto nasce da un'idea di Nicola Caione.
 
 La piattaforma è costituita dai seguenti componenti:
-* Backend (API REST)
+* Backend (API REST?)
 * Dashboard di amministrazione
 * Client (i.e. app disponibile sulle piattaforme Android / iOS - oppure applicazione web responsive)
 
