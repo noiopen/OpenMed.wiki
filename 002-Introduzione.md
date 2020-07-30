@@ -7,6 +7,11 @@ La piattaforma è costituita dai seguenti componenti:
 * Dashboard di amministrazione
 * Client (i.e. app disponibile sulle piattaforme Android / iOS - oppure applicazione web responsive)
 
+## Backend  - DA RIVEDERE
+
+* gestione turni
+* gestione utenti
+
 ## app per gli assistiti - DA RIVEDERE
 
 La app consentirà all'assistito di:
@@ -16,11 +21,6 @@ La app consentirà all'assistito di:
 * seguire la cura, inserendo informazioni rilevanti  ai fini della cura e del monitoraggio dell’utilizzo dei presidi medici e di eventuali problematiche occorse nella gestione della patologia/condizione
 * gestire appuntamenti con le strutture sanitarie
 * gestire i ticket e i pagamenti relativi alla prestazione sanitaria prenotata
-
-## gestione backoffice  - DA RIVEDERE
-
-* gestione turni
-* gestione utenti
 
 # Accessibilità
 
