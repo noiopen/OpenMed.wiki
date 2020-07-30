@@ -7,7 +7,7 @@ La piattaforma è costituita dai seguenti componenti:
 * Dashboard di amministrazione
 * Client (i.e. app disponibile sulle piattaforme Android / iOS - oppure applicazione web responsive)
 
-## app per gli assistiti
+## app per gli assistiti - DA RIVEDERE
 
 La app consentirà all'assistito di:
 * trovare l'ambulatorio più vicino
@@ -17,7 +17,7 @@ La app consentirà all'assistito di:
 * gestire appuntamenti con le strutture sanitarie
 * gestire i ticket e i pagamenti relativi alla prestazione sanitaria prenotata
 
-## gestione backoffice
+## gestione backoffice  - DA RIVEDERE
 
 * gestione turni
 * gestione utenti
