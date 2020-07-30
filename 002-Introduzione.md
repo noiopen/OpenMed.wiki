@@ -1,8 +1,11 @@
 Questo progetto nasce da una idea di Nicola Caione.
 
-La [FAIS](https://www.faisitalia.it/) Federazione Associazione Incontinenti Stomizzati, Onlus con circa 80000 associati, intende realizzare un progetto open source per una applicazione di telemedicina.
+Un gruppo di associazioni operanti nel terzo settore intende realizzare in OpenSource una app chiamata (temporaneamente) OpenMed. La soluzione sarà finanziata ricorrendo a donazioni.
 
-L'applicazione si compone di una app (disponibile per entrambe le piattaforme Android e IOS) e una web application per gestire il Backoffice.
+La piattaforma è costituita dai seguenti componenti:
+* Backend (API REST)
+* Dashboard di amministrazione
+* Client (i.e. app disponibile sulle piattaforme Android / iOS - oppure applicazione web responsive)
 
 ## app per gli assistiti
 
