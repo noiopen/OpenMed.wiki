@@ -1,6 +1,6 @@
-Questo progetto nasce da una idea di Nicola Caione.
-
 Un gruppo di associazioni operanti nel terzo settore intende realizzare in OpenSource una app chiamata (temporaneamente) OpenMed. La soluzione sarà finanziata ricorrendo a donazioni.
+
+Il progetto nasce da un'idea di Nicola Caione.
 
 La piattaforma è costituita dai seguenti componenti:
 * Backend (API REST)
